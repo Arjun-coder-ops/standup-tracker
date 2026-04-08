@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="StandupTracker Banner" width="100%">
+</p>
+
 # 🚀 StandupTracker
 
 A premium, high-performance daily standup and task management application designed for modern engineering teams. 
